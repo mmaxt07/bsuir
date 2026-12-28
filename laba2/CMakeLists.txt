@@ -7,6 +7,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 add_executable(university_app
     main.cpp
     university_base.cpp
+    university_exceptions.cpp
     university_ui.cpp
 )
 
