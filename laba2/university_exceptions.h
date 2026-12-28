@@ -9,8 +9,7 @@ namespace univ::exceptions {
 // Базовое исключение предметной области университета
 class UniversityException : public std::runtime_error {
 public:
-    explicit UniversityException(const std::string& message)
-        : std::runtime_error(message) {}
+    explicit UniversityException(const std::string& message);
 };
 
 // Ошибки валидации персональных и структурных данных
